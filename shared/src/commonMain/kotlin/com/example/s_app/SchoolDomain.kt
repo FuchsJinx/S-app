@@ -8,6 +8,7 @@ enum class UserRole(val title: String) {
 }
 
 enum class ModuleKey(val title: String) {
+    Home("Главная"),
     Schedule("Расписание занятий"),
     Journal("Электронный журнал"),
     Grades("Успеваемость"),
@@ -15,6 +16,7 @@ enum class ModuleKey(val title: String) {
     Directory("Справочники"),
     Reports("Отчеты и аналитика"),
     Admin("Администрирование"),
+    Profile("Профиль"),
 }
 
 enum class AttendanceStatus(val title: String) {
@@ -42,11 +44,20 @@ data class RoleAccess(
     val modules: Set<ModuleKey>,
 )
 
+data class LinkedStudent(
+    val studentId: Long,
+    val fullName: String,
+    val classId: Long,
+    val classLabel: String,
+)
+
 data class UserAccount(
     val id: String,
     val fullName: String,
     val role: UserRole,
     val linkedPersonId: String? = null,
+    val linkedStudents: List<LinkedStudent> = emptyList(),
+    val login: String = "",
 )
 
 data class Student(

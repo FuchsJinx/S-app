@@ -1,0 +1,59 @@
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:w="urn:schemas-microsoft-com:office:word"
+xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<meta charset="utf-8">
+<meta name=ProgId content=Word.Document>
+<title>Список литературы S-app</title>
+<style>
+body { font-family: "Times New Roman", serif; font-size: 14pt; line-height: 1.5; margin: 2cm; }
+h1 { font-size: 16pt; font-weight: bold; text-align: center; margin-bottom: 24pt; }
+p { text-align: justify; margin: 0 0 10pt 0; text-indent: 0; }
+</style>
+</head>
+<body>
+
+<h1>СПИСОК ИСПОЛЬЗОВАННЫХ ИСТОЧНИКОВ</h1>
+
+<p>1. JetBrains: официальный сайт языка Kotlin. – URL: https://kotlinlang.org/ (дата обращения: 16.06.2026). – Текст: электронный.</p>
+
+<p>2. Kotlin Multiplatform: документация. – URL: https://kotlinlang.org/docs/multiplatform.html (дата обращения: 16.06.2026). – Текст: электронный.</p>
+
+<p>3. Jetpack Compose Multiplatform: документация. – URL: https://www.jetbrains.com/lp/compose-multiplatform/ (дата обращения: 16.06.2026). – Текст: электронный.</p>
+
+<p>4. Android Developers: руководство по разработке приложений. – URL: https://developer.android.com/ (дата обращения: 16.06.2026). – Текст: электронный.</p>
+
+<p>5. SQLDelight: документация библиотеки. – URL: https://cashapp.github.io/sqldelight/ (дата обращения: 16.06.2026). – Текст: электронный.</p>
+
+<p>6. SQLite: официальная документация. – URL: https://www.sqlite.org/docs.html (дата обращения: 16.06.2026). – Текст: электронный.</p>
+
+<p>7. Gradle: система сборки проектов. – URL: https://docs.gradle.org/ (дата обращения: 16.06.2026). – Текст: электронный.</p>
+
+<p>8. Apache POI: работа с документами Microsoft Office. – URL: https://poi.apache.org/ (дата обращения: 16.06.2026). – Текст: электронный.</p>
+
+<p>9. OpenPDF: библиотека генерации PDF-документов. – URL: https://github.com/LibrePDF/OpenPDF (дата обращения: 16.06.2026). – Текст: электронный.</p>
+
+<p>10. 1С: Колледж Проф: образовательные решения: сайт. – URL: https://solutions.1c.ru/catalog/college-prof (дата обращения: 16.06.2026). – Текст: электронный.</p>
+
+<p>11. Stack Overflow: вопросы по Kotlin и Android. – URL: https://stackoverflow.com/questions/tagged/kotlin (дата обращения: 16.06.2026). – Текст: электронный.</p>
+
+<p>12. GitHub: платформа для хостинга исходного кода. – URL: https://github.com/ (дата обращения: 16.06.2026). – Текст: электронный.</p>
+
+<p>13. Material Design 3: руководство по проектированию интерфейсов. – URL: https://m3.material.io/ (дата обращения: 16.06.2026). – Текст: электронный.</p>
+
+<p>14. OWASP: рекомендации по безопасному хранению паролей. – URL: https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html (дата обращения: 16.06.2026). – Текст: электронный.</p>
+
+<p>15. Bvbinfo.ru: профориентационный портал: сайт. – URL: https://bvbinfo.ru/ (дата обращения: 16.06.2026). – Текст: электронный.</p>
+
+<p>16. Жемеров, С. Kotlin в действии / С. Жемеров, Д. Исакова ; пер. с англ. – Санкт-Петербург: Питер, 2021. – 512 с. – ISBN 978-5-4461-1370-1.</p>
+
+<p>17. Дронов, В. А. Изучаем Kotlin / В. А. Дронов. – Санкт-Петербург: БХВ-Петербург, 2022. – 608 с. – ISBN 978-5-9775-4123-4.</p>
+
+<p>18. Галуненко, Т. Разработка Android-приложений на Kotlin / Т. Галуненко. – Москва: БХВ-Петербург, 2021. – 416 с. – ISBN 978-5-9775-3954-5.</p>
+
+<p>19. Фowler, M. Архитектура корпоративных программных приложений / М. Фаулер ; пер. с англ. – Москва: Вильямс, 2020. – 544 с. – ISBN 978-5-907144-72-8.</p>
+
+<p>20. Communications of the ACM: информационные системы в образовании : сайт. – URL: https://cacm.acm.org/ (дата обращения: 16.06.2026). – Текст: электронный.</p>
+
+</body>
+</html>
