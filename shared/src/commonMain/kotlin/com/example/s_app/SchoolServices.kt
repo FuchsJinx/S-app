@@ -15,6 +15,8 @@ class SchoolApp(
     val sync: SyncSqlService,
     val auth: AuthService,
 ) {
+
+    
     companion object {
         fun createDemo(): SchoolApp {
             val sqlDatabase = createAuthDatabase()
